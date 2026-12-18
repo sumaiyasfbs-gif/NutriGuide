@@ -1,0 +1,511 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: honeydew;
+    color: darkslategray;
+}
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background-color: seagreen;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    background-color: darkgreen;
+    text-align: center;
+    padding: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: lightgreen;
+}
+
+
+/* =========================
+   HOME / HERO
+========================= */
+
+.hero {
+    min-height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 25px;
+
+    background-image: url("images/healthy-food.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 750px;
+
+    background-color: white;
+
+    padding: 45px 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px gray;
+}
+
+.small-heading {
+    color: seagreen;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: darkgreen;
+
+    font-size: 46px;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: dimgray;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.button {
+    display: inline-block;
+
+    background-color: darkorange;
+
+    color: white;
+
+    padding: 14px 28px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: orangered;
+}
+
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+#foods,
+#tips {
+    padding: 75px 30px;
+}
+
+.title {
+    text-align: center;
+
+    color: darkgreen;
+
+    font-size: 34px;
+
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+
+    color: gray;
+
+    font-size: 16px;
+
+    margin-bottom: 45px;
+}
+
+
+/* =========================
+   FOOD CONTAINERS
+========================= */
+
+.food-container {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+.food-card {
+    background-color: white;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px lightgray;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card summary {
+    list-style: none;
+
+    text-align: center;
+}
+
+.food-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.food-card img {
+    width: 100%;
+
+    height: 180px;
+
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card-content h3 {
+    color: seagreen;
+
+    font-size: 21px;
+
+    margin-bottom: 7px;
+}
+
+.card-content p {
+    color: gray;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   FOOD MINI CONTAINERS
+========================= */
+
+.food-list {
+    padding: 18px;
+
+    background-color: snow;
+
+    border-top: 1px solid lightgray;
+}
+
+.food-item {
+    background-color: honeydew;
+
+    border: 1px solid lightgreen;
+
+    padding: 13px;
+
+    margin-bottom: 10px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 2px 7px lightgray;
+}
+
+.food-item:last-child {
+    margin-bottom: 0;
+}
+
+.food-item h4 {
+    color: darkgreen;
+
+    font-size: 17px;
+
+    margin-bottom: 5px;
+}
+
+.food-item p {
+    color: dimgray;
+
+    font-size: 13px;
+
+    line-height: 1.4;
+}
+
+.food-card[open] {
+    box-shadow: 0 8px 25px lightgreen;
+}
+
+
+/* =========================
+   DIET PLAN
+========================= */
+
+.diet-section {
+    background-color: lightyellow;
+
+    padding: 75px 30px;
+}
+
+.diet-container {
+    max-width: 1000px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.diet-card {
+    background-color: white;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px lightgray;
+
+    transition: 0.3s;
+}
+
+.diet-card:hover {
+    transform: translateY(-7px);
+}
+
+.diet-card img {
+    width: 100%;
+
+    height: 200px;
+
+    object-fit: cover;
+}
+
+.diet-content {
+    padding: 22px;
+
+    text-align: center;
+}
+
+.diet-card h3 {
+    color: darkorange;
+
+    font-size: 24px;
+
+    margin-bottom: 12px;
+}
+
+.diet-card p {
+    color: dimgray;
+
+    line-height: 1.6;
+
+    font-size: 15px;
+}
+
+
+/* =========================
+   HEALTHY TIPS
+========================= */
+
+.tips {
+    max-width: 900px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 22px;
+}
+
+.tip {
+    background-color: white;
+
+    padding: 28px;
+
+    border-left: 6px solid seagreen;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px lightgray;
+
+    transition: 0.3s;
+}
+
+.tip:hover {
+    transform: translateY(-5px);
+}
+
+.tip h3 {
+    color: seagreen;
+
+    font-size: 20px;
+
+    margin-bottom: 10px;
+}
+
+.tip p {
+    color: dimgray;
+
+    line-height: 1.6;
+
+    font-size: 15px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: darkgreen;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+footer h3 {
+    font-size: 26px;
+
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+.copyright {
+    margin-top: 20px;
+
+    font-size: 14px;
+}
+
+.disclaimer {
+    font-size: 12px;
+
+    color: lightgray;
+
+    max-width: 600px;
+
+    margin: 15px auto;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media screen and (max-width: 850px) {
+
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .diet-container {
+        grid-template-columns: 1fr;
+
+        max-width: 500px;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media screen and (max-width: 550px) {
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    nav a {
+        display: inline-block;
+
+        margin: 6px 8px;
+    }
+
+    .hero {
+        padding: 35px 15px;
+    }
+
+    .
